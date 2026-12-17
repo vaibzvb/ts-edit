@@ -423,6 +423,23 @@ Model editing is not a panacea for adversarial robustness. Deployment of TS-Edit
 
 ## Citation
 
-This repository accompanies an anonymous paper submission.
+Paper: [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835)
 
-A final citation will be added after the review process.
+### BibTeX
+
+```bibtex
+@article{achar2026tsedit,
+  title         = {TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models},
+  author        = {Achar, Vaibhav and Nagabhushan, Jathin Shettigar and
+                   Bhardwaj, Abhishek and Sengupta, Saptarshi},
+  year          = {2026},
+  eprint        = {2612.04835},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.04835}
+}
+```
+
+### APA
+
+Achar, V., Nagabhushan, J. S., Bhardwaj, A., & Sengupta, S. (2026). TS-Edit: A model editing framework for adversarial defense in time-series foundation models. arXiv. https://doi.org/10.48550/arXiv.2612.04835
